@@ -1,0 +1,10 @@
+#ifndef DPP_SERVER_H
+#define DPP_SERVER_H
+
+#define DPP_PORT 5050
+#define DPP_MAX_PHILOSOPHERS 20
+#define DPP_MAX_CLIENTS 64
+#define DPP_LINE_MAX 1024
+#define DPP_LINE_MAX_OLD 2048
+
+#endif
